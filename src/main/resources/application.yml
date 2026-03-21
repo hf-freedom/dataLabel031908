@@ -1,0 +1,22 @@
+server:
+  port: 0
+
+spring:
+  application:
+    name: dataLabel03p5
+  thymeleaf:
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+    encoding: UTF-8
+    cache: false
+
+admin:
+  username: admin
+  password: admin123
+
+logging:
+  level:
+    com.datalabel.aspect: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
